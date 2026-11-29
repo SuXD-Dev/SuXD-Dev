@@ -4,7 +4,7 @@
 
 Eu não escrevo software do jeito tradicional — eu **orquestro**: arquiteto, especifico e reviso, e um esquadrão de modelos de IA (Gemini, Mistral, GLM, Kimi — via Claude Code) escreve o código. Vibecoding de verdade: a prova não é o discurso, é o [repo](https://github.com/SuXD-Dev/Axion).
 
-Meu ambiente inteiro de desenvolvimento roda num **Galaxy A57 5G com Termux, sem root**. Isso não é limitação — é o ponto do projeto.
+Meu ambiente inteiro de desenvolvimento roda num **Galaxy A57 5G com Termux, COM Ephemeral root (root temporário via DirtyFrag)**. Isso não é limitação — é o ponto do projeto.
 
 ## O que eu tô construindo
 
