@@ -2,7 +2,7 @@
 
 **Vibecoder. Brasileiro. Programo do celular.**
 
-Eu não escrevo software do jeito tradicional — eu **orquestro**: arquiteto, especifico e reviso, e um esquadrão de modelos de IA (Gemini, Mistral, GLM, Kimi — via Claude Code) escreve o código. Vibecoding de verdade: a prova não é o discurso, é o [repo](https://github.com/SuXD-Dev/Axion).
+Eu não escrevo software do jeito tradicional — eu **orquestro**: arquiteto, especifico e reviso, e um esquadrão de modelos de IA (Gemini, Mistral, GLM, Kimi — via Claude Code e ZCode) escreve o código. Vibecoding de verdade: a prova não é o discurso, é o [repo](https://github.com/SuXD-Dev/Axion).
 
 Meu ambiente inteiro de desenvolvimento roda num **Galaxy A57 5G com Termux, COM Ephemeral root (Root temporário via DirtyFrag)**. Isso não é limitação — é o ponto do projeto.
 
