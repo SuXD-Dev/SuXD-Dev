@@ -12,7 +12,7 @@ Eu não escrevo software do jeito tradicional — eu **orquestro**: arquiteto, e
 
 Meu ambiente inteiro de desenvolvimento roda num **Galaxy A57 5G com Termux, COM Ephemeral root (Root temporário via DirtyFrag)**. Isso não é limitação — é a tese: **software pessoal roda em hardware pessoal.**
 
-> 🏆 **Conquistas no GitHub:** [![Pull Shark](https://img.shields.io/badge/%F0%9F%A6%88_Pull_Shark-%C3%973-1f6feb)](https://github.com/SuXD-Dev?tab=achievements&achievement=pull-shark) [![Quickdraw](https://img.shields.io/badge/%E2%9A%A1_Quickdraw-%C3%971-8957e5)](https://github.com/SuXD-Dev?tab=achievements&achievement=quickdraw) [![YOLO](https://img.shields.io/badge/%F0%9F%9A%80_YOLO-%C3%971-e2e203)](https://github.com/SuXD-Dev?tab=achievements&achievement=yolo) — PRs de verdade, merged de verdade.
+> 🏆 **Conquistas no GitHub:** [![Pull Shark](https://img.shields.io/badge/%F0%9F%A6%88_Pull_Shark-%C3%974-1f6feb)](https://github.com/SuXD-Dev?tab=achievements&achievement=pull-shark) [![Quickdraw](https://img.shields.io/badge/%E2%9A%A1_Quickdraw-%C3%971-8957e5)](https://github.com/SuXD-Dev?tab=achievements&achievement=quickdraw) [![YOLO](https://img.shields.io/badge/%F0%9F%9A%80_YOLO-%C3%971-e2e203)](https://github.com/SuXD-Dev?tab=achievements&achievement=yolo) — PRs de verdade, merged de verdade.
 
 ## 🪼 Testa o Axion AGORA, sem instalar nada
 
