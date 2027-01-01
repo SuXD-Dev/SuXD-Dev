@@ -1,18 +1,29 @@
 # SuXD-Dev
 
-**Vibecoder. Brasileiro. Programo do celular.**
+**Vibecoder. Brasileiro. Programo do celular — e rodo Linux dentro dele.**
 
-[![Playground no ar](https://img.shields.io/website?url=https%3A%2F%2Fsuxd-dev.github.io%2FAxion%2Fplayground%2F&label=Playground%20%28sem%20conta%29&logo=github)](https://suxd-dev.github.io/Axion/playground/)
+[![OneA57 no ar](https://img.shields.io/website?url=https%3A%2F%2Fsuxd-dev.github.io%2FA57-Arch%2F&label=OneA57%20%C2%B7%20site&logo=github)](https://suxd-dev.github.io/A57-Arch/)
+[![Release OneA57](https://img.shields.io/badge/OneA57-v0.1.0%20%28experimental%29-1793D1?logo=archlinux&logoColor=white)](https://github.com/SuXD-Dev/A57-Arch/releases/tag/v0.1.0)
+[![Playground no ar](https://img.shields.io/badge/Axion_Playground-online-2ECC41?logo=github)](https://suxd-dev.github.io/Axion/playground/)
 [![Release](https://img.shields.io/github/v/release/SuXD-Dev/Axion?label=Axion)](https://github.com/SuXD-Dev/Axion/releases/latest)
 [![Portátil](https://img.shields.io/badge/Axion-port%C3%A1til%20%28pendrive%29-4CAF50?logo=windows)](https://github.com/SuXD-Dev/Axion/releases/latest)
 ![Termux](https://img.shields.io/badge/Galaxy_A57_5G-Termux-2ECC41?logo=android&logoColor=white)
 ![Windows nativo](https://img.shields.io/badge/Windows-nativo%20sem%20WSL-0078D4?logo=windows&logoColor=white)
 
-Eu não escrevo software do jeito tradicional — eu **orquestro**: arquiteto, especifico e reviso, e um esquadrão de modelos de IA (Gemini, Mistral, GLM, Kimi — via Claude Code e ZCode) escreve o código. Vibecoding de verdade: a prova não é o discurso, é o [repo](https://github.com/SuXD-Dev/Axion).
+Eu não escrevo software do jeito tradicional — eu **orquestro**: arquiteto, especifico e reviso, e um esquadrão de modelos de IA (Gemini, Mistral, GLM, Kimi, DeepSeek, Qwen — via Claude Code, ZCode e afins) escreve o código. Vibecoding de verdade: a prova não é o discurso, é o [repo](https://github.com/SuXD-Dev/Axion).
 
 Meu ambiente inteiro de desenvolvimento roda num **Galaxy A57 5G com Termux, COM Ephemeral root (Root temporário via DirtyFrag)**. Isso não é limitação — é a tese: **software pessoal roda em hardware pessoal.**
 
 > 🏆 **Conquistas no GitHub:** [![Pull Shark](https://img.shields.io/badge/%F0%9F%A6%88_Pull_Shark-%C3%974-1f6feb)](https://github.com/SuXD-Dev?tab=achievements&achievement=pull-shark) [![Quickdraw](https://img.shields.io/badge/%E2%9A%A1_Quickdraw-%C3%971-8957e5)](https://github.com/SuXD-Dev?tab=achievements&achievement=quickdraw) [![YOLO](https://img.shields.io/badge/%F0%9F%9A%80_YOLO-%C3%971-e2e203)](https://github.com/SuXD-Dev?tab=achievements&achievement=yolo) — PRs de verdade, merged de verdade.
+
+## 🐧 OneA57 — Arch Linux + KDE Plasma Mobile no Galaxy A57 5G
+
+**Arch Linux ARM (aarch64) + KDE Plasma Mobile (705 pacotes) rodando no guest slot do OneOS, dentro do kernel da One UI — sem flash, sem GSI, tudo em `/data/local/tmp/oneos`.** O `onea57.apk` baixa o runtime + rootfs direto dos Releases, confere cada SHA-256 e sobe a sessão no próprio aparelho (`SM-A576B`, Exynos 1680): GPU via **radv-xclipse (Mesa 27) + Zink**, KWin 6.8.4 virtual + Xwayland, alto-falante funcionando, retorno pra One UI com Volume Up + Volume Down por 3 s.
+
+- 🌐 **Site:** [suxd-dev.github.io/A57-Arch](https://suxd-dev.github.io/A57-Arch/)
+- 📦 **Release v0.1.0 (experimental):** [onea57.apk + runtime + rootfs](https://github.com/SuXD-Dev/A57-Arch/releases/tag/v0.1.0)
+- 🧵 **Apresentação no OneOS:** [fahadalijaved/OneOS#632](https://github.com/fahadalijaved/OneOS/issues/632)
+- 📖 **Docs em 5 idiomas** (PT-BR, EN, ES, ZH, RU) no [repo A57-Arch](https://github.com/SuXD-Dev/A57-Arch)
 
 ## 🪼 Testa o Axion AGORA, sem instalar nada
 
@@ -24,14 +35,15 @@ O [**Playground**](https://suxd-dev.github.io/Axion/playground/) é a interface 
 
 ## O que eu tô construindo
 
-- **[Axion](https://github.com/SuXD-Dev/Axion)** — IA pessoal self-hosted em **V1.3.1** (com **edição portátil** — extrair e rodar, dados em `./data`): servidor C++17 single-binary (`axiond`) com llama.cpp + LiteRT-LM embutidos, gateway multi-provider (NVIDIA NIM, Gemini, OpenRouter, Z.AI...), site Next.js em Liquid Glass, **oceano de águas-vivas ASCII (Kurage)**, modo agente com aprovação de comandos, terminal real no navegador (PTY — ConPTY no Windows) e o AxionCode CLI. Roda **nativo** no Termux/Android, Linux (ARM64/x86_64) **e Windows sem WSL**. Sem nuvem de terceiros, sem assinatura.
-- **[axion-companion](https://github.com/SuXD-Dev/axion-companion)** — cliente Android nativo (Kotlin) do axiond: Liquid Glass, 6 eras de design, cores Monet do wallpaper, chat via SSE. Feito com ajuda do [ZCode](https://zcode.z.ai/en).
-- **[bloxcode](https://github.com/SuXD-Dev/bloxcode)** — experimentos em Luau.
+- **[OneA57 (A57-Arch)](https://github.com/SuXD-Dev/A57-Arch)** — Arch Linux ARM + KDE Plasma Mobile no Galaxy A57 5G em cima do OneOS Linux, sem modificar nenhuma partição. **v0.1.0 experimental** com app controlador que baixa, verifica SHA-256 e instala tudo sozinho.
+- **[Axion](https://github.com/SuXD-Dev/Axion)** — IA pessoal self-hosted em **V1.3.1** (com **edição portátil** — extrair e rodar, dados em `./data`): servidor C++17 single-binary (`axiond`) com llama.cpp + LiteRT-LM embutidos, gateway multi-provider (NVIDIA NIM, Gemini, OpenRouter, Z.AI...), site Next.js em Liquid Glass, **oceano de águas-vivas ASCII (Kurage)**, modo agente com aprovação de comandos, terminal real no navegador (PTY — ConPTY no Windows) e o AxionCode CLI. Roda **nativo** no Termux/Android, Linux (ARM64/x86_64) **e Windows sem WSL** — com app nativo em Tauri.
+- **[axion-companion](https://github.com/SuXD-Dev/axion-companion)** — cliente Android nativo (Kotlin + Compose) do axiond: Liquid Glass, 6 eras de design, cores Monet do wallpaper, chat via SSE. Feito com ajuda do [ZCode](https://zcode.z.ai/en).
+- **[bloxcode](https://github.com/SuXD-Dev/bloxcode)** — porte do [OpenCode](https://github.com/sst/opencode) pra Luau: agente de codificação com IA que roda dentro de executores de Roblox (tools, sessões, system prompt), com créditos ao OpenCode (MIT).
 - **[jalep-v2](https://github.com/SuXD-Dev/jalep-v2)** — fork de estudos: Next.js + Prisma.
 
 ## Stack
 
-`C++17 · llama.cpp · LiteRT-LM · TypeScript · Next.js/React · Kotlin · SQLite · Win32/ConPTY · Termux/bash`
+`Arch Linux ARM · KDE Plasma Mobile · C++17 · llama.cpp · LiteRT-LM · TypeScript · Next.js/React · Kotlin · Rust/Tauri · SQLite · Win32/ConPTY · Luau · Termux/bash`
 
 ## Princípios
 
@@ -42,7 +54,7 @@ O [**Playground**](https://suxd-dev.github.io/Axion/playground/) é a interface 
 
 ## Agora
 
-**Axion v1.3.1 no ar** — [Playground público no GitHub Pages](https://suxd-dev.github.io/Axion/playground/) (sem conta, sem install), **edição portátil** pra Windows x64 e Linux/Termux (extrair → dois cliques → navegador; dados na pasta, pendrive-friendly), axiond **nativo no Windows sem WSL** e ApprovalCard no modo agente (v1.3.2). O resto tá cozinhando — quando sair, tá aqui.
+**OneA57 v0.1.0 (experimental) no ar** — Arch Linux ARM + KDE Plasma Mobile rodando de verdade no Galaxy A57 5G, site novo no GitHub Pages e a issue [#632 aberta no OneOS](https://github.com/fahadalijaved/OneOS/issues/632). **Axion v1.3.1** com [Playground público](https://suxd-dev.github.io/Axion/playground/) (sem conta, sem install), **edição portátil** pra Windows x64 e Linux/Termux e axiond **nativo no Windows sem WSL**. O resto tá cozinhando — quando sair, tá aqui.
 
 ## Me acha
 
